@@ -246,7 +246,13 @@ PRODUCT_PACKAGES += \
     SettingsProviderOverlay2201116SI \
     SettingsProviderOverlay2201116SR \
     SettingsProviderOverlay2201116PG \
-    SettingsProviderOverlay2201116PI
+    SettingsProviderOverlay2201116PI \
+    WifiOverlay2201116SG \
+    WifiOverlay2201116SC \
+    WifiOverlay2201116SI \
+    WifiOverlay2201116SR \
+    WifiOverlay2201116PG \
+    WifiOverlay2201116PI
 
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/overlay/config-odm.xml:$(TARGET_COPY_OUT_ODM)/overlay/config/config.xml \
